@@ -5,7 +5,7 @@
 <h1 align="center">Craftsman</h1>
 
 <p align="center">
-  <b>Claude Code skills that take a feature from spec to reviewed PR, without burning tokens.</b>
+  <b>Spend tokens like an engineer.</b>
 </p>
 
 <p align="center">
