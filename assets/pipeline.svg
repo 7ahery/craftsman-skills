@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="410" viewBox="0 0 840 410" role="img" aria-labelledby="t d">
+  <title id="t">How Craftsman spends tokens</title>
+  <desc id="d">An idea becomes a spec, then tickets. model-plan sorts each ticket by risk and uncertainty to haiku, sonnet or opus. Every ticket is reviewed, the finished build gets an acceptance check, and a PR comes out. retro measures what each ticket cost.</desc>
+  <style>
+    /* GitHub shows this through an img tag: CSS animations play, scripts would not. */
+    text { font-family: ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6e8ef; }
+    .name { font-size: 14px; font-weight: 600; }
+    .sub { font-size: 12px; fill: #a3a9bb; }
+    .mid { text-anchor: middle; }
+    .box { fill: #1a1e2b; stroke: #343b50; }
+    .wire { fill: none; stroke: #343b50; stroke-width: 2; }
+    .flow { fill: none; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1 15; animation: flow 1.2s linear infinite; }
+    .slow { animation-duration: 2.4s; }
+    @keyframes flow { to { stroke-dashoffset: -16; } }
+    @media (prefers-reduced-motion: reduce) { .flow { animation: none; } }
+  </style>
+
+  <rect x="0.5" y="0.5" width="839" height="409" rx="16" fill="#10131c" stroke="#2a3042"/>
+
+  <text x="24" y="46" font-size="24" font-weight="700">Spend tokens where the risk is</text>
+  <text x="24" y="72" class="sub" font-size="13">Every ticket gets the cheapest model that can do it well.</text>
+
+  <!-- wires -->
+  <g class="wire">
+    <path d="M86 168V196M86 252V280M148 308H180"/>
+    <path d="M292 144H330M292 224H330M292 304H330"/>
+    <path d="M550 144H588M550 224H588M550 304H588"/>
+    <path d="M680 158H716M766 204V244"/>
+    <path d="M766 336V360Q766 372 754 372H248Q236 372 236 360V336" stroke-dasharray="4 5"/>
+  </g>
+  <g stroke="#8b93a8">
+    <path class="flow" d="M86 168V196"/><path class="flow" d="M86 252V280"/><path class="flow" d="M148 308H180"/>
+    <path class="flow" d="M680 158H716"/><path class="flow" d="M766 204V244"/>
+  </g>
+  <path class="flow" stroke="#4ade80" d="M292 144H330"/><path class="flow" stroke="#4ade80" d="M550 144H588"/>
+  <path class="flow" stroke="#22d3ee" d="M292 224H330"/><path class="flow" stroke="#22d3ee" d="M550 224H588"/>
+  <path class="flow" stroke="#a78bfa" d="M292 304H330"/><path class="flow" stroke="#a78bfa" d="M550 304H588"/>
+  <path class="flow slow" stroke="#f59e0b" d="M766 336V360Q766 372 754 372H248Q236 372 236 360V336"/>
+
+  <!-- idea, spec, tickets -->
+  <g class="box">
+    <rect x="24" y="112" width="124" height="56" rx="10"/>
+    <rect x="24" y="196" width="124" height="56" rx="10"/>
+    <rect x="24" y="280" width="124" height="56" rx="10"/>
+  </g>
+  <g class="mid">
+    <text x="86" y="145" class="name">Your idea</text>
+    <text x="86" y="221" class="name">Spec</text><text x="86" y="239" class="sub">to-spec</text>
+    <text x="86" y="305" class="name">Tickets</text><text x="86" y="323" class="sub">to-tickets</text>
+  </g>
+
+  <!-- model-plan -->
+  <rect x="180" y="112" width="112" height="224" rx="10" fill="#2a2113" stroke="#f59e0b"/>
+  <g class="mid">
+    <text x="236" y="142" class="name">model-plan</text>
+    <text x="236" y="186" class="sub">How unclear?</text>
+    <text x="236" y="208" class="sub">How risky?</text>
+    <text x="236" y="230" class="sub">Not how big.</text>
+    <path d="M196 284H276" stroke="#6b5220"/>
+    <text x="236" y="310" font-size="12" style="fill:#fbbf24">You approve</text>
+  </g>
+
+  <!-- model lanes -->
+  <rect x="330" y="112" width="220" height="64" rx="10" fill="#13251d" stroke="#4ade80"/>
+  <text x="346" y="140" class="name" style="fill:#4ade80">haiku</text>
+  <text x="346" y="161" class="sub">Docs, config, renames</text>
+  <rect x="330" y="192" width="220" height="64" rx="10" fill="#10252c" stroke="#22d3ee"/>
+  <text x="346" y="220" class="name" style="fill:#22d3ee">sonnet</text>
+  <text x="346" y="241" class="sub">The default for clear tickets</text>
+  <rect x="330" y="272" width="220" height="64" rx="10" fill="#1f1a33" stroke="#a78bfa"/>
+  <text x="346" y="300" class="name" style="fill:#a78bfa">opus</text>
+  <text x="346" y="321" class="sub">Only for a named reason</text>
+  <g text-anchor="end" font-size="14" font-weight="600">
+    <text x="536" y="140" style="fill:#4ade80">$</text>
+    <text x="536" y="220" style="fill:#22d3ee">$$</text>
+    <text x="536" y="300" style="fill:#a78bfa">$$$</text>
+  </g>
+
+  <!-- review, acceptance, PR -->
+  <g class="box">
+    <rect x="588" y="112" width="92" height="224" rx="10"/>
+    <rect x="716" y="112" width="100" height="92" rx="10"/>
+    <rect x="716" y="244" width="100" height="92" rx="10"/>
+  </g>
+  <g class="mid">
+    <text x="634" y="211" class="name">Review</text>
+    <text x="634" y="232" class="sub">every ticket,</text><text x="634" y="248" class="sub">fresh eyes</text>
+    <text x="766" y="149" class="name">Acceptance</text>
+    <text x="766" y="169" class="sub">run the</text><text x="766" y="185" class="sub">real build</text>
+    <text x="766" y="286" class="name">PR</text><text x="766" y="307" class="sub">ready for you</text>
+  </g>
+
+  <!-- retro loop -->
+  <rect x="362" y="358" width="278" height="28" rx="14" fill="#10131c" stroke="#6b5220"/>
+  <text x="501" y="376" class="mid" font-size="12" style="fill:#fbbf24">retro measures what each ticket cost</text>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "name": "craftsman-skills",
+  "description": "Craftsman: Claude Code skills that take a feature from spec to reviewed PR on a token budget.",
+  "owner": {
+    "name": "Michael Tahery",
+    "email": "62007525+7ahery@users.noreply.github.com"
+  },
+  "plugins": [
+    {
+      "name": "craftsman",
+      "source": "./",
+      "description": "Take a feature from spec to reviewed PR with subagents, on a token budget. Writes the spec, cuts it into tickets, picks the cheapest model that can do each one well, reviews every ticket, checks the finished build against its user stories, and measures what the run cost."
+    }
+  ]
+}

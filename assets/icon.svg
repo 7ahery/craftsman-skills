@@ -1,0 +1,6 @@
+<!-- The slash command /c. .claude-plugin/icon.png is the same mark on a full square, without the rounded corners. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Craftsman">
+  <rect width="1024" height="1024" rx="224" fill="#f4efe6"/>
+  <path d="M368 190H496L276 834H148Z" fill="#ff4b2b"/>
+  <path d="M828 470A190 190 0 1 0 828 694" fill="none" stroke="#161412" stroke-width="118"/>
+</svg>

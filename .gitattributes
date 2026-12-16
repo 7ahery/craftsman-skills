@@ -1,0 +1,2 @@
+# Keep skill and manifest files LF on every platform so Windows checkouts don't churn.
+* text=auto eol=lf

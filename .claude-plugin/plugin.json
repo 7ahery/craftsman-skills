@@ -1,0 +1,10 @@
+{
+  "name": "craftsman",
+  "version": "0.7.0",
+  "license": "MIT",
+  "description": "Take a feature from spec to reviewed PR with subagents, on a token budget. Writes the spec, cuts it into tickets, picks the cheapest model that can do each one well, reviews every ticket, checks the finished build against its user stories, and measures what the run cost.",
+  "author": {
+    "name": "Michael Tahery",
+    "email": "62007525+7ahery@users.noreply.github.com"
+  }
+}
