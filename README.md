@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/pipeline.svg" alt="An idea becomes a spec, then tickets. model-plan sends each ticket to haiku, sonnet or opus by risk and uncertainty. Every ticket is reviewed, the build gets an acceptance check, and a PR comes out. retro measures what each ticket cost." width="100%">
+  <img src="assets/pipeline.svg" alt="How Craftsman works. You talk an idea through, then /to-spec and /to-tickets turn it into a spec and tickets. In /orchestrator, model-plan picks haiku, sonnet or opus by how unclear and how risky each ticket is, and you approve before anything is built. An optional refiner splits big or risky tickets. Agents build tickets in parallel with TDD, a separate agent reviews each one, and an acceptance check runs the real build against the user stories. You merge the PR. /retro shows what each ticket cost." width="100%">
 </p>
 
 Talk a feature through with Claude, then let the plugin write the spec, cut it into tickets, and build them with subagents while you make the decisions.
